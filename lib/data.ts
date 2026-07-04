@@ -8,6 +8,7 @@ export const profile = {
   phone: "+91-9682944104",
   linkedin: "https://linkedin.com/in/rishabh-pal-003a011b1",
   github: "https://github.com/rishabhpal15092000",
+  gitlab: "https://gitlab.com/Rishabh1283",
 };
 
 export const summary =

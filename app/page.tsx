@@ -91,6 +91,14 @@ function Hero() {
         >
           LinkedIn
         </a>
+        <a
+          href={profile.gitlab}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg border border-border px-5 py-2.5 font-medium transition hover:border-accent/60"
+        >
+          GitLab
+        </a>
       </div>
       <p className="mt-6 font-mono text-xs text-muted">📍 {profile.location}</p>
     </section>
@@ -298,6 +306,14 @@ function Footer() {
             className="hover:text-foreground"
           >
             LinkedIn
+          </a>
+          <a
+            href={profile.gitlab}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-foreground"
+          >
+            GitLab
           </a>
           <a
             href={`mailto:${profile.email}`}
